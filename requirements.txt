@@ -1,0 +1,10 @@
+tensorflow
+tensorflow-hub
+tensorflow-datasets
+tf-keras
+numpy
+streamlit
+scikit-learn
+matplotlib
+setuptools<81
+importlib_resources
